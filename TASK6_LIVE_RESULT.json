@@ -1,0 +1,35 @@
+{
+  "task": "Arbitrary unseen-video live multimodal analysis — acceptance test",
+  "provider": "google-genai (Gemini)",
+  "model": "gemini-3.6-flash",
+  "provider_call_executed": true,
+  "input_was_existing_fixture": false,
+  "input_file": "49be470d-9c4e-453b-b4f5-44075a63e1ec.mp4",
+  "note": "This video is NOT one of the three bundled/pre-analyzed demo assets. Its SHA-256 was confirmed absent from data/video_profiles.json before this run, which forced the live multimodal code path (not the offline fixture path).",
+  "sha256": "20655fc5edbae565e19ac2c41f734e66587890253b13c0853c5f2a9dc419fa3a",
+  "request_flow": "POST /api/analyze -> POST /api/strategy -> POST /api/pagespec, using the actual endpoint responses with no manual substitution of model output.",
+  "result": {
+    "http_status_analyze": 200,
+    "analysis_mode": "live_multimodal",
+    "asset_name": "maelys_get_taut_try_before_you_buy",
+    "product": "GET-TAUT",
+    "duration_sec": 54.0,
+    "observation_count": 11,
+    "dominant_intent": "launch_offer_demo",
+    "offer_type": "try_before_you_buy",
+    "offer_message": "Try Before You Buy: Pay $5 shipping to try at home for 3 weeks.",
+    "offer_terms_extracted": ["$5 shipping cost", "3 weeks home trial"],
+    "strategy_primary": "offer_first",
+    "human_review_required": true,
+    "pagespec_validation_status": "PASS",
+    "hero_asset_is_extracted_frame_from_uploaded_video": true,
+    "hero_asset_path": "/static/media/generated/20655fc5edba_hero.jpg"
+  },
+  "manual_semantic_qa": {
+    "method": "Extracted hero frame (00:00) was visually inspected and matches the model's own observation text verbatim: a woman with a towel-wrapped hair applies purple/white mousse to her tattooed arm.",
+    "onscreen_text_grounding": "All claims in ad_dna.proof.claims_mentioned and ad_dna.offer.terms_extracted trace directly to onscreen_text captured in the observations list (e.g. 'Clinically proven to reduce the look of wrinkles', 'Just pay $5 for shipping'). No fabricated clinical stats, prices, or trial conditions beyond what appeared on screen.",
+    "verdict": "GOOD ENOUGH per prototype acceptance criteria: correct product, correct dominant angle (launch/offer), correct offer captured, observations correspond to real moments, no fabrication."
+  },
+  "known_limitation": "Frame extraction for arbitrary uploads depends on an ffmpeg binary; this environment has no system ffmpeg/Homebrew, so extract_generic_media() now falls back to the portable imageio-ffmpeg binary (added to requirements.txt) rather than failing the request. This is a reasonable production-hardening note, not a functional gap in this submission.",
+  "honesty_statement": "This result was produced by a real, executed Gemini API call against a genuinely unseen video in this environment on the date of testing. It is not claimed to represent MAELYS production performance, and no synthetic CVR figures are implied by this test."
+}

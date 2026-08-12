@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+static/media/generated/
+TEST_REPORT_RESULTS.json

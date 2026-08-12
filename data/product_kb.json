@@ -1,0 +1,23 @@
+{
+  "GET-DREAMY": {
+    "grounding_status":"public_maelys_grounded",
+    "usage":"Apply nightly and massage until absorbed",
+    "public_claims":[
+      {"id":"dreamy_smoother_90","text":"90% said their skin feels smoother","basis":"Self-assessment on 30 participants after 56 days"},
+      {"id":"dreamy_tighter_83","text":"83% said their skin looks visibly tighter","basis":"Self-assessment on 30 participants after 56 days"},
+      {"id":"dreamy_loose_80","text":"80% said it helps tighten the appearance of loose skin","basis":"Self-assessment on 30 participants after 56 days"}
+    ],
+    "offer":{"type":"try_before_you_buy","trial_days":21,"rule":"Resolve current price/shipping/commercial terms at generation time; never infer them from the ad."},
+    "approved_components":["hero","problem_story","transformation_proof","product_solution","clinical_proof","reviews","offer","faq","mechanism"]
+  },
+  "GET-TAUT": {
+    "grounding_status":"public_maelys_grounded_partial",
+    "usage":"Follow current approved product instructions; demo uses only high-level application language.",
+    "public_claims":[
+      {"id":"taut_wrinkle_public","text":"Visibly reduces the look of wrinkles / supports firmer-looking skin","basis":"Public MAËLYS GET-TAUT landing-page language; exact approved claim wording must be resolved from the production claims source."},
+      {"id":"taut_texture_public","text":"Mousse-to-oil / lightweight product experience","basis":"Public MAËLYS landing-page and supplied-ad creative language; exact ingredient/claim wording requires internal approval."}
+    ],
+    "offer":{"type":"try_before_you_buy","trial_days":21,"rule":"Resolve current eligibility, price and shipping terms from the commerce/offer source."},
+    "approved_components":["hero","benefit_strip","product_demo","mechanism","clinical_proof","reviews","transformation_proof","offer","faq"]
+  }
+}

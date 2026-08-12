@@ -1,0 +1,92 @@
+{
+  "2ceb6022ea5dba3ad503a010eaebb0f046239aaf8991ad266072fcb802a17189": {
+    "asset_name": "GET-DREAMY TBYB / social-proof montage",
+    "product": "GET-DREAMY",
+    "duration_sec": 58.58,
+    "analysis_provenance": "Content-derived profile from the supplied video using timestamped sampled-frame review. This offline submission build does not claim live multimodal-model inference.",
+    "observations": [
+      {"time":"00:00","visual":"Creator-led opening; woman reacts directly to camera","onscreen_text":null},
+      {"time":"00:07","visual":"Close product texture / purple GET-DREAMY jar","onscreen_text":"$5 TO TRY!"},
+      {"time":"00:15","visual":"Transformation / body comparison imagery","onscreen_text":"TRY BEFORE YOU BUY"},
+      {"time":"00:22","visual":"Creator demonstrates body-toning whip","onscreen_text":"our Body Toning Whip can actually"},
+      {"time":"00:29","visual":"Product applied to skin","onscreen_text":"Just pay $5 for shipping"},
+      {"time":"00:37","visual":"Multiple customer / UGC examples","onscreen_text":"5 Star Reviews"},
+      {"time":"00:44","visual":"Stacked GET-DREAMY product jars","onscreen_text":null},
+      {"time":"00:51","visual":"Creator using product in nighttime setting","onscreen_text":"Try Before You Buy"}
+    ],
+    "ad_dna": {
+      "customer_problem":"Loose-looking / less-firm body skin",
+      "audience_context":["body-firming shopper","risk-sensitive trial shopper"],
+      "dominant_intent":"offer_social_proof",
+      "primary_angle":"risk_reversal",
+      "hook":"Low-friction $5 trial / Try Before You Buy",
+      "primary_promise":"Try a body-firming routine with low purchase risk",
+      "emotional_frame":"Reduce purchase anxiety through social proof and trialability",
+      "proof":{"primary_type":"social_proof","secondary_types":["before_after","creator_demo"],"claims_mentioned":[]},
+      "offer":{"type":"try_before_you_buy","message":"$5 to try / pay shipping","terms_extracted":["shipping-first framing","trial-before-full-payment"]},
+      "creator_visual":{"format":"multi_creator_ugc_montage","creator_present":true,"product_demo_present":true,"before_after_present":true},
+      "objections_raised":["Will it work for me?","Is it worth committing to?"],
+      "cta_intent":"start_trial"
+    }
+  },
+  "f744619ec097d749192e4506bfcace6bed8d015495bda061f5c35cd9c5637f75": {
+    "asset_name": "GET-TAUT ingredient / demo / clinical creative",
+    "product": "GET-TAUT",
+    "duration_sec": 55.25,
+    "analysis_provenance": "Content-derived profile from the supplied video using timestamped sampled-frame review. This offline submission build does not claim live multimodal-model inference.",
+    "observations": [
+      {"time":"00:00","visual":"Creator applies product to arm","onscreen_text":"Glaucine + Squalane"},
+      {"time":"00:07","visual":"Close application / rub-in demonstration","onscreen_text":null},
+      {"time":"00:14","visual":"Creator shows absorption / finish","onscreen_text":null},
+      {"time":"00:21","visual":"GET-TAUT product hero","onscreen_text":"AND YOU CAN TRY IT BEFORE YOU BUY IT!"},
+      {"time":"00:28","visual":"Application proof on body","onscreen_text":"Clinically proven to reduce the look of wrinkles"},
+      {"time":"00:35","visual":"Body application / glow result","onscreen_text":"Leaving your skin with a gorgeous glow"},
+      {"time":"00:41","visual":"Creator testimonial","onscreen_text":"It's not greasy or sticky"},
+      {"time":"00:48","visual":"Product / package sequence","onscreen_text":"Just ... for ..."}
+    ],
+    "ad_dna": {
+      "customer_problem":"Sagging-looking / wrinkled body skin and texture concerns",
+      "audience_context":["firming shopper","ingredient / efficacy seeker"],
+      "dominant_intent":"clinical_demo",
+      "primary_angle":"mechanism_and_proof",
+      "hook":"Ingredient-led application demo",
+      "primary_promise":"Firmer-looking skin with a lightweight finish and visible glow",
+      "emotional_frame":"Confidence through tangible product experience and efficacy proof",
+      "proof":{"primary_type":"clinical","secondary_types":["product_demo","creator_testimonial"],"claims_mentioned":["clinically proven to reduce the look of wrinkles"]},
+      "offer":{"type":"try_before_you_buy","message":"Try before you buy","terms_extracted":[]},
+      "creator_visual":{"format":"creator_demo_plus_product_hero","creator_present":true,"product_demo_present":true,"before_after_present":false},
+      "objections_raised":["Will it feel greasy or sticky?","Does it visibly work?"],
+      "cta_intent":"try_product"
+    }
+  },
+  "0d6fd65add2f5b7d15f04a00d21904307255ba4893aef2ea529fd5f1d25d137a": {
+    "asset_name": "GET-TAUT launch / viral-product / $5 trial creative",
+    "product": "GET-TAUT",
+    "duration_sec": 66.41,
+    "analysis_provenance": "Content-derived profile from the supplied video using timestamped sampled-frame review. This offline submission build does not claim live multimodal-model inference.",
+    "observations": [
+      {"time":"00:00","visual":"Creator introduces product directly to camera","onscreen_text":"MAELYS BRAND NEW GET-TAUT"},
+      {"time":"00:08","visual":"Creator holds GET-TAUT / compares product","onscreen_text":null},
+      {"time":"00:17","visual":"Texture close-up","onscreen_text":"WE'RE GIVING YOU A CHANCE TO TRY OUR MOST VIRAL PRODUCT"},
+      {"time":"00:25","visual":"Application to upper body","onscreen_text":"Immediately hydrates the skin"},
+      {"time":"00:33","visual":"Product demo / texture","onscreen_text":null},
+      {"time":"00:41","visual":"Creator explains mousse / texture","onscreen_text":"made into this fluffy texture"},
+      {"time":"00:50","visual":"Body comparison / sagging-skin result imagery","onscreen_text":"that targets the look of sagging skin"},
+      {"time":"00:58","visual":"Creator with product / offer close","onscreen_text":"Just pay $5 for shipping"}
+    ],
+    "ad_dna": {
+      "customer_problem":"Sagging-looking body skin / firmness",
+      "audience_context":["new-product shopper","viral-product / social shopper","trial shopper"],
+      "dominant_intent":"launch_offer_demo",
+      "primary_angle":"viral_launch_and_trial",
+      "hook":"Brand-new / viral-product opportunity",
+      "primary_promise":"Hydration plus firmer-looking skin through a distinctive texture/formula",
+      "emotional_frame":"Novelty and low-risk discovery",
+      "proof":{"primary_type":"product_demo","secondary_types":["transformation","social_popularity"],"claims_mentioned":["immediately hydrates the skin","targets the look of sagging skin"]},
+      "offer":{"type":"try_before_you_buy","message":"Just pay $5 for shipping","terms_extracted":["shipping-first framing"]},
+      "creator_visual":{"format":"creator_launch_demo","creator_present":true,"product_demo_present":true,"before_after_present":true},
+      "objections_raised":["Is this new product worth trying?","What does the texture feel like?"],
+      "cta_intent":"start_trial"
+    }
+  }
+}
