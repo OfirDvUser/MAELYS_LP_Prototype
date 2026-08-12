@@ -1,61 +1,46 @@
 # MAËLYS Ad-to-Landing-Page Prototype
 
-## Context
-
-Prototype for Part 2 of the MAËLYS Head of AI assignment.
-
-The system takes a **video advertisement** as input and generates a matching landing-page experience, including **page strategy, copy, structure, and content recommendations**, with ATC/CVR as the main business objective.
+Prototype for Part 2 of the MAËLYS Head of AI assignment: given a video ad, automatically
+generate a matching landing page — page strategy, copy, structure, and content
+recommendations — with ATC/CVR as the target business outcome.
 
 ## Main Functionality
 
-* Analyzes the video into structured **Ad DNA**.
-* Uses product, claims, offer, and available historical evidence to select an appropriate **page strategy**.
-* Generates a structured **PageSpec** rather than free-form HTML.
-* Validates claims, offers, and supported components before rendering.
-* Produces a mobile-first landing-page preview.
-* Supports confidence-aware behavior, including human review for ambiguous or cold-start cases.
-* Includes deterministic fallback behavior if a serving decision fails.
-* Supports both:
+- Analyzes a video ad into structured **Ad DNA** (customer problem, hook, proof type, offer, CTA intent).
+- Selects a page **strategy** using product/claims/offer knowledge and historical evidence.
+- Generates a structured **PageSpec** — never free-form HTML — and validates claims, offers, and components before rendering.
+- Renders a mobile-first landing-page preview.
+- Requires human review only when the decision is ambiguous or evidence is cold-start; otherwise auto-selects.
+- Falls back deterministically (no AI) if a serving decision fails.
+- Works with 3 bundled demo videos out of the box, or any new video via live Gemini multimodal analysis.
 
-  * three reproducible bundled demo videos,
-  * live multimodal analysis for new videos when a Gemini API key is configured.
+The bundled historical performance dataset is **synthetic** — used only to demonstrate ranking,
+confidence, and review mechanics, not MAËLYS performance.
 
-The included historical performance dataset is **synthetic** and is used only to demonstrate ranking, confidence, cold-start, and review mechanics. It does not represent MAËLYS performance.
+## Architecture
+
+```
+Video → Ad DNA → strategy (evidence + heuristic) → human review (if needed)
+      → PageSpec → validation (blocks unsupported claims/offers) → landing page
+```
 
 ## Run
 
-Create the environment and install dependencies:
-
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-```
-
-Start the application:
-
-```bash
 python -m uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
-Open:
+Open `http://127.0.0.1:8000`. The three bundled videos load directly from the UI.
 
-```text
-http://127.0.0.1:8000
-```
-
-The three bundled demo videos can be loaded directly from the UI.
-
-For live analysis of a new video, set a Gemini API key before starting the app:
+For live analysis of a new video, set a Gemini API key first:
 
 ```bash
-export GOOGLE_API_KEY="YOUR_KEY"
-# or GEMINI_API_KEY
-
-python -m uvicorn app:app --host 127.0.0.1 --port 8000
+export GOOGLE_API_KEY="YOUR_KEY"   # or GEMINI_API_KEY
 ```
 
-To run the regression suite:
+## Tests
 
 ```bash
 python run_regression.py
